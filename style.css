@@ -1,0 +1,62 @@
+/* Chatbot overall page */
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Chat container */
+#chatbox {
+  width: 320px;
+  height: 450px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  padding: 10px;
+  overflow-y: auto;
+}
+
+/* Messages */
+.user {
+  color: blue;
+  margin: 6px 0;
+}
+
+.bot {
+  color: green;
+  margin: 6px 0;
+}
+
+/* Input area */
+#inputArea {
+  width: 320px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+#inputArea input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+#inputArea button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+#inputArea button:hover {
+  background: #45a049;
+}
